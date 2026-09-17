@@ -51,6 +51,18 @@ All networks (except Starknet) share the same endpoint structure:
   V2 API offers enhanced features including integrator fee support, improved response metadata, and new endpoints. Currently available on EVM networks. See [V2 Migration Guide](/api-reference/v2-migration) for details.
 </Note>
 
+<Warning>
+  **Native tokens in EVM route responses**: When a route request uses native ETH as the input or output, the corresponding `inputToken` or `outputToken` in the response represents WETH (the wrapped token), not native ETH. The same applies to native tokens and their wrapped equivalents on other EVM networks.
+
+  Do not infer whether a swap uses native tokens from the returned token address or name. Use `routeSwapType` in the route response, or the route-level `route.swap_type` in the generated calldata:
+
+  - `0` — Native token → ERC-20 token (native input).
+  - `1` — ERC-20 token → native token (native output).
+  - `2` — ERC-20 token → ERC-20 token (no native input or output, even if a token is WETH).
+
+  A wrapped token in the response does not mean the user must provide or will receive the wrapped token; the swap type determines how the swap is executed.
+</Warning>
+
 ## Quick Start
 
 Here's a complete example of how to perform a swap:
