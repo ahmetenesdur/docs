@@ -245,6 +245,48 @@
       }
     ]
   },
+  "redirects": [
+    {
+      "source": "/api-reference/scroll/endpoint/route",
+      "destination": "/api-reference/endpoints/route"
+    },
+    {
+      "source": "/api-reference/scroll/endpoint/execute",
+      "destination": "/api-reference/endpoints/execute"
+    },
+    {
+      "source": "/api-reference/scroll/endpoint/calldata",
+      "destination": "/api-reference/endpoints/calldata"
+    },
+    {
+      "source": "/api-reference/scroll/endpoint/healthCheck",
+      "destination": "/api-reference/endpoints/health-check"
+    },
+    {
+      "source": "/api-reference/scroll/endpoint/overview",
+      "destination": "/api-reference/introduction"
+    },
+    {
+      "source": "/api-reference/scroll/route-params",
+      "destination": "/api-reference/endpoints/route"
+    },
+    {
+      "source": "/api-reference/scroll/execute-params",
+      "destination": "/api-reference/endpoints/execute"
+    },
+    {
+      "source": "/api-reference/citrea/:slug*",
+      "destination": "/api-reference/introduction"
+    },
+    {
+      "source": "/integrate-best-trading/fibrous-smart-contracts/scroll",
+      "destination": "/integrate-best-trading/fibrous-smart-contracts/evm-router"
+    },
+    {
+      "source": "/quickstart",
+      "destination": "/api-reference/introduction"
+    }
+  ],
   "footer": {
     "socials": {
       "x-twitter": "https://x.com/fibrousfinance",
