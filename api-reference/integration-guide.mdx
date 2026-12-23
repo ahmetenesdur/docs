@@ -319,8 +319,9 @@ async function handleApiRequest(url, options) {
 
 **Default Limits:**
 
-- 200 requests per minute (shared across all endpoints)
-- Rate limits reset every minute
+- Free API (no key): 50 requests per minute per IP address
+- With an API key: 100 requests per minute per key
+- All networks and endpoints share one limit
 
 **Best Practices:**
 
@@ -328,7 +329,7 @@ async function handleApiRequest(url, options) {
 class RateLimiter {
   constructor() {
     this.queue = [];
-    this.requestsPerMinute = 200;
+    this.requestsPerMinute = 50; // 100 with an API key
     this.windowStart = Date.now();
     this.requestCount = 0;
   }
@@ -365,8 +366,8 @@ async function makeRequest(url) {
 
 **For Higher Limits:**
 
-- Generate and manage your API keys at the [Fibrous Partnership Portal](https://portal.fibrous.finance/) for increased rate limits
-- Contact [contact@fibrous.finance](mailto:contact@fibrous.finance) for enterprise limits
+- Generate and manage your API keys at the [Fibrous Partnership Portal](https://portal.fibrous.finance/)
+- For more than 100 requests per minute, contact [contact@fibrous.finance](mailto:contact@fibrous.finance)
 
 ---
 
