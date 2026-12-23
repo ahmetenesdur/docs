@@ -8,7 +8,6 @@ Official documentation for [Fibrous Finance](https://fibrous.finance) - a DEX ag
 
 - **Starknet** - V1 API + dedicated Starknet endpoints
 - **Base** - V1 + V2 API
-- **Citrea** - V1 + V2 API
 - **HyperEVM** - V1 + V2 API
 - **Monad** - V2 API
 

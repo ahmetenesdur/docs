@@ -13,7 +13,6 @@ Fibrous aggregates liquidity from multiple DEX protocols on each supported chain
 |-------|--------------|
 | **Starknet** | ETH |
 | **Base** | ETH |
-| **Citrea** | cBTC |
 | **HyperEVM** | HYPE |
 | **Monad** | MON |
 
@@ -44,16 +43,6 @@ Fibrous aggregates liquidity from multiple DEX protocols on each supported chain
   Base accepts both `0x0000000000000000000000000000000000000000` and `0xEeeeeEeeeEeEeeEeEeEeeEEEeeeeEeeeeeeeEEeE` for native ETH.
 </Tip>
 
-### Citrea
-
-| Token | Symbol | Address | Decimals |
-|-------|--------|---------|----------|
-| Citrea Bitcoin | cBTC | `0x0000000000000000000000000000000000000000` | 18 |
-| Wrapped Citrea Bitcoin | wcBTC | `0x3100000000000000000000000000000000000006` | 18 |
-| Bridged USD Coin | USDC.e | `0xE045e6c36cF77FAA2CfB54466D71A3aEF7bbE839` | 6 |
-<Tip>
-  Citrea accepts `0x0000000000000000000000000000000000000000` for native cBTC. wcBTC is the wrapped version of cBTC.
-</Tip>  
 ### HyperEVM
 
 | Token | Symbol | Address | Decimals |
@@ -176,28 +165,6 @@ Fibrous aggregates liquidity from multiple DEX protocols on each chain. You can 
     ```
     
     **Available Sources:** HyperSwap (V2, V2 Stable, V3), KittenSwap (V2, V2 Stable, V3, Algebra V4), Laminar (V2, V3), Ramses (CL, V3), Project X, Hybra Finance (V2, V2 Stable, V3, V4), Hyper Cat V3, GLiquid V3, Curve (TwoCrypto, Stable, TriCrypto), Balancer (Gyro ECLP, ReCCLAMM, Stable, Stable Surge, Weighted, LB Pool), HyperBrick LB, Valantis, BrownFi V2, Upheaval V3, UltraSolid (V2, V3), RingSwap, Funnel (V1, V2), SpinUp (V2, Stable)
-  </Tab>
-  
-  <Tab title="Citrea">
-    ```bash
-    curl https://graph.fibrous.finance/citrea/protocols
-    ```
-    
-    **Example Response:**
-    ```json
-    [
-      {
-        "amm_name": "protocolName",
-        "protocol": 1,
-        "type": "V3",
-        "display_name": "Protocol Name",
-        "image_url": "https://raw.githubusercontent.com/..."
-      }
-      // ... more protocols (will be available at launch)
-    ]
-    ```
-    
-    **Available Sources:** Protocol information will be available once Citrea mainnet launches.
   </Tab>
   
   <Tab title="Monad">

@@ -13,8 +13,7 @@ Fibrous Finance provides optimal token swap routing across multiple blockchain n
 | ------------ | -------- | ---------- |
 | **Starknet** | SN_MAIN  | `starknet` |
 | **Base**     | 8453     | `base`     |
-| **Citrea**   | 4114     | `citrea`   |
-| **HyperEVM** | 998      | `hyperevm` |
+| **HyperEVM** | 999      | `hyperevm` |
 | **Monad**    | 143      | `monad`    |
 
 ## Chain Details
@@ -85,40 +84,6 @@ Fibrous Finance provides optimal token swap routing across multiple blockchain n
       Base accepts both `0x0000000000000000000000000000000000000000` and `0xEeeeeEeeeEeEeeEeEeEeeEEEeeeeEeeeeeeeEEeE` for native ETH.
     </Tip>
   </Accordion>
-  <Accordion title="Citrea" icon="scroll">
-    ### Overview
-
-    Citrea is Bitcoin's first ZK rollup that enhances Bitcoin blockspace with zero-knowledge technology. It uses Bitcoin as a settlement layer via its BitVM-based trust-minimized two-way bridge, Clementine, while maintaining full EVM compatibility.
-
-    ### Key Features
-
-    - **VM Type**: Type 2 zkEVM (EVM Equivalent)
-    - **Native Token**: cBTC
-    - **Block Time**: TBD
-    - **Unique Features**: Bitcoin settlement layer, zero-knowledge proofs, full EVM compatibility, BitVM-based bridge
-
-    ### Network Information
-
-    - **Chain ID**: 4114
-    - **RPC Endpoint**: TBD
-    - **Explorer**: [Citrea Explorer](https://explorer.mainnet.citrea.xyz)
-    - **API Base URL**: `https://api.fibrous.finance/citrea/{version}`
-    - **Latest API Version**: `v2`
-    - **Website**: [Citrea](https://citrea.xyz)
-    - **Router Address**: `0x274602a953847d807231d2370072F5f4E4594B44` [View on Explorer](https://explorer.mainnet.citrea.xyz/address/0x274602a953847d807231d2370072F5f4E4594B44)
-
-    ### Common Tokens
-
-    | Token | Address                                      | Decimals |
-    | ----- | -------------------------------------------- | -------- |
-    | cBTC  | `0x0000000000000000000000000000000000000000` | 18       |
-    | wcBTC | `0x3100000000000000000000000000000000000006` | 18       |
-    | USDC.e| `0xE045e6c36cF77FAA2CfB54466D71A3aEF7bbE839` | 6        |
-
-    <Note>
-      Citrea is fully EVM compatible (Type 2 zkEVM), enabling all EVM developers to easily build on Bitcoin. The rollup keeps settlement and data availability on-chain, on Bitcoin, while providing a modular execution layer.
-    </Note>
-  </Accordion>
   <Accordion title="HyperEVM" icon="bolt">
     ### Overview
 
@@ -133,7 +98,7 @@ Fibrous Finance provides optimal token swap routing across multiple blockchain n
 
     ### Network Information
 
-    - **Chain ID**: 998
+    - **Chain ID**: 999
     - **RPC Endpoint**: Contact HyperEVM for details
     - **API Base URL**: `https://api.fibrous.finance/hyperevm/{version}`
     - **Latest API Version**: `v2`
@@ -208,9 +173,8 @@ const chains = fibrous.supportedChains;
 // Supported chains:
 // - starknet (SN_MAIN)
 // - base (8453)
-// - citrea (4114)
-// - hyperevm (998)
-// - monad (41454)
+// - hyperevm (999)
+// - monad (143)
 ```
 
 ### Smart Contract Support

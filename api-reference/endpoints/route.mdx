@@ -25,11 +25,6 @@ Route endpoint finds the optimal trading path through Fibrous' integrated liquid
     https://api.fibrous.finance/hyperevm/route
     ```
   </Tab>
-  <Tab title="Citrea">
-    ```bash
-    https://api.fibrous.finance/citrea/route
-    ```
-  </Tab>
   <Tab title="Monad">
     ```bash
     https://api.fibrous.finance/monad/route
@@ -58,7 +53,7 @@ Route endpoint finds the optimal trading path through Fibrous' integrated liquid
   The contract address of the input token.
 
   <Tabs>
-    <Tab title="Base/HyperEVM/Citrea/Monad">
+    <Tab title="Base/HyperEVM/Monad">
       Use `0xEeeeeEeeeEeEeeEeEeEeeEEEeeeeEeeeeeeeEEeE` or `0x0000000000000000000000000000000000000000` for native tokens
     </Tab>
     <Tab title="Starknet">
@@ -415,12 +410,6 @@ func main() {
     - Native token: HYPE
     - Common tokens: USDC, WHYPE
     - Average block time: ~2 seconds
-  </Accordion>
-  <Accordion title="Citrea">
-    - Native token: cBTC
-    - Common tokens: wcBTC, USDC.e
-    - Average block time: TBD
-    - Bitcoin's first ZK rollup with EVM compatibility
   </Accordion>
   <Accordion title="Starknet">
     - Native token: ETH

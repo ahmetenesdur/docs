@@ -25,11 +25,6 @@ The Health Check endpoint allows you to verify the API status and check if a spe
     https://api.fibrous.finance/hyperevm/healthcheck
     ```
   </Tab>
-  <Tab title="Citrea">
-    ```bash
-    https://api.fibrous.finance/citrea/healthcheck
-    ```
-  </Tab>
   <Tab title="Monad">
     ```bash
     https://api.fibrous.finance/monad/healthcheck
@@ -133,7 +128,7 @@ check_health('base')
 ```javascript
 class FibrousClient {
   constructor() {
-    this.networks = ['base', 'hyperevm', 'citrea', 'starknet'];
+    this.networks = ['base', 'hyperevm', 'monad', 'starknet'];
   }
   
   async getHealthyNetwork() {

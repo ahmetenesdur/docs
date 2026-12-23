@@ -25,11 +25,6 @@ The Execute endpoint generates the necessary transaction data to execute a token
     https://api.fibrous.finance/hyperevm/execute
     ```
   </Tab>
-  <Tab title="Citrea">
-    ```bash
-    https://api.fibrous.finance/citrea/execute
-    ```
-  </Tab>
   <Tab title="Monad">
     ```bash
     https://api.fibrous.finance/monad/execute
@@ -452,7 +447,7 @@ func main() {
 ## Network-Specific Notes
 
 <Tabs>
-  <Tab title="EVM Chains (Base, HyperEVM, Citrea)">
+  <Tab title="EVM Chains (Base, HyperEVM, Monad)">
     - Use standard EVM transaction format
     - Native token swaps require sending value with transaction
     - Approve token spending before swap if not native token

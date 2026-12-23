@@ -6,7 +6,7 @@ description: "Find answers to common questions about Fibrous"
 ## General
 
 <Accordion title="What is Fibrous?">
-  Fibrous is an advanced DEX aggregator and liquidity hub for the Starknet, Citrea, Monad, HyperEVM, and Base ecosystems. It operates by scanning all available liquidity sources, intelligently splitting trades across them to find the optimal price and route for any swap. This allows users to access the entire liquidity of these ecosystems through a single, efficient platform, ensuring best-price execution.
+  Fibrous is an advanced DEX aggregator and liquidity hub for the Starknet, Monad, HyperEVM, and Base ecosystems. It operates by scanning all available liquidity sources, intelligently splitting trades across them to find the optimal price and route for any swap. This allows users to access the entire liquidity of these ecosystems through a single, efficient platform, ensuring best-price execution.
 </Accordion>
 
 <Accordion title="Does Fibrous have a native token?">
@@ -20,11 +20,11 @@ description: "Find answers to common questions about Fibrous"
 ## Features and Functionality
 
 <Accordion title="How does Fibrous work?">
-  Fibrous functions as a smart router. It scans liquidity and pricing data from all integrated sources across Starknet, Citrea, Monad, Base and HyperEVM. For each trade, the algorithm intelligently splits the order across multiple venues to determine the most optimal route. This process guarantees users get the best possible execution price without needing to manually compare sources.
+  Fibrous functions as a smart router. It scans liquidity and pricing data from all integrated sources across Starknet, Monad, Base and HyperEVM. For each trade, the algorithm intelligently splits the order across multiple venues to determine the most optimal route. This process guarantees users get the best possible execution price without needing to manually compare sources.
 </Accordion>
 
 <Accordion title="What distinguishes Fibrous from other aggregators?">
-  Fibrous is a leading liquidity aggregator with deep integrations into the Starknet, Citrea, Monad, HyperEVM and Base ecosystems. Its key distinction lies in combining comprehensive liquidity access with a suite of powerful, user-centric features. Tools like **Batch Swaps** and **Limit Orders** provide traders with enhanced efficiency and greater control, offering a more advanced trading experience than standard aggregators.
+  Fibrous is a leading liquidity aggregator with deep integrations into the Starknet, Monad, HyperEVM and Base ecosystems. Its key distinction lies in combining comprehensive liquidity access with a suite of powerful, user-centric features. Tools like **Batch Swaps** and **Limit Orders** provide traders with enhanced efficiency and greater control, offering a more advanced trading experience than standard aggregators.
 </Accordion>
 
 <Accordion title="What tools does the Fibrous Interface provide to its users?">
@@ -40,12 +40,16 @@ description: "Find answers to common questions about Fibrous"
 ## Fees and Costs
 
 <Accordion title="What is the service fee within Fibrous?">
-  Fibrous charges a service fee that varies depending on the swap complexity:
+  On **Starknet**, Fibrous charges a service fee that varies depending on the swap complexity:
 
   - Single-route swaps: 0.02% fee
   - Multi-route swaps: 0.15% fee
 
-  This fee is automatically deducted from the swap amount. There are no additional fees charged by Fibrous, but standard network transaction fees (gas fees) apply.
+  This fee is automatically deducted from the swap amount.
+
+  On **Base**, **HyperEVM** and **Monad** there is no service fee: Fibrous only keeps the positive surplus, when a swap returns more than the quoted amount.
+
+  There are no additional fees charged by Fibrous, but standard network transaction fees (gas fees) apply.
 </Accordion>
 
 <Accordion title="Are there any gas fees?">
@@ -97,11 +101,11 @@ description: "Find answers to common questions about Fibrous"
 
   **EVM Networks:** Fibrous provides a compatible interface for nearly 94 wallets, including the widely used MetaMask.
 
-  Ensure your wallet is connected to Starknet, Citrea, Monad, Base or HyperEVM to interact with Fibrous.
+  Ensure your wallet is connected to Starknet, Monad, Base or HyperEVM to interact with Fibrous.
 </Accordion>
 
 <Accordion title="Is there any prerequisite software or extensions to access Fibrous?">
-  You only need a compatible wallet that supports Starknet, Citrea, Monad, HyperEVM or Base. There are no additional software downloads or browser extensions required to use Fibrous.
+  You only need a compatible wallet that supports Starknet, Monad, HyperEVM or Base. There are no additional software downloads or browser extensions required to use Fibrous.
 </Accordion>
 
 <Accordion title="What steps should I take if I face a transaction-related issue?">
@@ -142,7 +146,7 @@ description: "Find answers to common questions about Fibrous"
 ## Tokens and Swapping
 
 <Accordion title="Which tokens can I swap on Fibrous?">
-  Fibrous supports all tokens available through its integrated liquidity sources on the Starknet, Citrea, Monad, HyperEVM and Base networks.
+  Fibrous supports all tokens available through its integrated liquidity sources on the Starknet, Monad, HyperEVM and Base networks.
 
   For user convenience, the interface features a default list of the most popular tokens. However, users can trade any token by simply searching for its name or pasting its contract address into the search bar.
 </Accordion>
@@ -160,13 +164,6 @@ description: "Find answers to common questions about Fibrous"
   - Nostra
   - SithSwap
   - StarkDeFi
-
-  **Citrea Network DEXs:**
-
-  - Satsuma
-  - JuiceSwap
-  - JuiceSwap Vault
-  - JuiceSwap StablecoinBridge
 
   **Monad Network DEXs:**
 
@@ -249,7 +246,7 @@ description: "Find answers to common questions about Fibrous"
 </Accordion>
 
 <Accordion title="Does Fibrous support cross-chain swaps?">
-  Currently, Fibrous does not directly support cross-chain swaps. Fibrous operates as an aggregator within its integrated networks (Starknet, Citrea, Monad, Base, HyperEVM). To trade assets using the Fibrous interface, users must first bridge their tokens onto one of these supported networks.
+  Currently, Fibrous does not directly support cross-chain swaps. Fibrous operates as an aggregator within its integrated networks (Starknet, Monad, Base, HyperEVM). To trade assets using the Fibrous interface, users must first bridge their tokens onto one of these supported networks.
 </Accordion>
 
 ---
