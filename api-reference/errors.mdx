@@ -132,34 +132,25 @@ Validation errors occur when request parameters don't meet the required format o
 ### 429 Too Many Requests
 
 **Error Code:** `429`  
-**Message:** `ThrottlerException: Too Many Requests`
+**Message:** `Too many requests`
 
-**Description:** You have exceeded the rate limit for API requests. The default rate limit is 200 requests per minute.
+**Description:** You have exceeded the rate limit: 50 requests per minute per IP address without an API key, or 100 requests per minute per key with one. See [Rate Limit](/api-reference/rate-limit).
 
 **Example:**
 ```json
 {
   "statusCode": 429,
-  "message": "ThrottlerException: Too Many Requests",
-  "error": "Too Many Requests"
+  "message": "Too many requests"
 }
 ```
 
 **Response Headers:**
-- `X-RateLimit-Limit`: Maximum number of requests allowed
-- `X-RateLimit-Remaining`: Number of requests remaining in the current window
-- `X-RateLimit-Reset`: Time when the rate limit resets (Unix timestamp)
-- `Retry-After`: Seconds to wait before retrying
+- `Retry-After`: Seconds to wait before retrying (`60`)
 
 **Solution:**
-- Wait for the rate limit to reset (check `Retry-After` header)
-- Implement exponential backoff in your retry logic
-- Generate and manage your API keys at the [Fibrous Partnership Portal](https://portal.fibrous.finance/) for higher rate limits
-- Contact [contact@fibrous.finance](mailto:contact@fibrous.finance) for enterprise rate limits
-
-<Info>
-API keys provide higher rate limits. Generate and manage your API keys at the [Fibrous Partnership Portal](https://portal.fibrous.finance/).
-</Info>
+- Wait for the time in the `Retry-After` header, then retry
+- Use an API key from the [Fibrous Partnership Portal](https://portal.fibrous.finance/)
+- For more than 100 requests per minute, contact [contact@fibrous.finance](mailto:contact@fibrous.finance)
 
 ---
 
@@ -220,7 +211,7 @@ if (!response.ok) {
 
 ### 2. Handle Rate Limiting
 
-Implement exponential backoff for rate limit errors:
+Wait for the time in the `Retry-After` header before you retry:
 
 ```javascript
 async function fetchWithRetry(url, options, retries = 3) {
@@ -359,8 +350,7 @@ GET /monad/v2/route?amount=1000&tokenInAddress=0x...&tokenOutAddress=0x...
 ```json
 {
   "statusCode": 429,
-  "message": "ThrottlerException: Too Many Requests",
-  "error": "Too Many Requests"
+  "message": "Too many requests"
 }
 ```
 

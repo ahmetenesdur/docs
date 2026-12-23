@@ -1,10 +1,27 @@
 ---
 title: 'Rate Limit'
-description: 'Learn about API rate limits and enterprise options'
+description: 'Request limits with and without an API key'
 ---
 
 # Rate Limit
 
-The rate limit varies based on the load of the API, but generally it's 200 request per minute. This is across all public endpoints and not specific to each endpoint.
+## Free API
 
-For higher rate limits, generate and manage your API keys at the [Fibrous Partnership Portal](https://portal.fibrous.finance/). To purchase an enterprise rate limit, please send an email to [contact@fibrous.finance](mailto:contact@fibrous.finance) with as many details as possible about your project name, size, and usage requirements. 
+No key is needed. The limit is **50 requests per minute per IP address**.
+
+## API key
+
+With a key, the limit is **100 requests per minute per key**. Create and manage your keys at the [Fibrous Partnership Portal](https://portal.fibrous.finance/) and send the key in the `X-API-Key` header:
+
+```bash
+curl -H "X-API-Key: your-api-key-here" \
+  "https://api.fibrous.finance/base/v2/healthcheck"
+```
+
+For a higher limit, email [contact@fibrous.finance](mailto:contact@fibrous.finance) with your project name and the request rate you need.
+
+## How requests are counted
+
+- All networks and endpoints share one limit, health checks included.
+- Requests with an unknown or revoked key are counted as Free API requests.
+- Over the limit, the API answers `429` with a `Retry-After: 60` header. Wait that many seconds before you retry. See [Error Codes](/api-reference/errors#429-too-many-requests).
